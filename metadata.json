@@ -1,0 +1,6 @@
+{
+  "name": "Ragdoll Arena: Brutal Cards & Crates",
+  "description": "Physics ragdoll combat arena with procedural PBR visuals, liquid blood simulation, handcrafted weapon models, collectible crates, and elemental powers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
